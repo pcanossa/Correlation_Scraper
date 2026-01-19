@@ -51,6 +51,6 @@ Linha 50: <span class="profile">user_tag</span>
 
 ## ⚖️ Licença
 
-Distribuído sob a licença MIT. Veja `LICENSE` para mais informações.
+Distribuído sob a licença Apache. Veja `LICENSE` para mais informações.
 
 
